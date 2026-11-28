@@ -1,0 +1,14 @@
+hotel-management/
+├── index.php
+├── login.php
+├── dashboard.php
+├── logout.php
+├── database.php
+├── rooms/        (index.php, add.php, edit.php)
+├── guests/       (index.php, add.php)
+├── bookings/     (index.php, add.php)
+├── payments/     (index.php)
+├── includes/     (header.php, sidebar.php, footer.php)
+└── assets/
+    ├── css/style.css
+    └── js/script.js
